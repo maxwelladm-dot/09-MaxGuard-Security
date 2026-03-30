@@ -1,0 +1,16 @@
+# Python - Arquivos de cache (lixo de execução)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# Configurações de editores (VS Code)
+.vscode/
+.idea/
+
+# Bibliotecas locais (caso você crie um ambiente virtual)
+venv/
+env/
